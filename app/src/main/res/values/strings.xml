@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Speech Translator</string>
+
+    <string-array name="languages_array">
+        <item>English</item>
+        <item>Spanish</item>
+        <item>French</item>
+        <item>Japanese</item>
+        <item>Korean</item>
+    </string-array>
+</resources>
